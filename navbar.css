@@ -1,0 +1,71 @@
+body {
+    background-color: #f2ede0;
+}
+
+.nav-icon {
+    font-size: 1.4rem;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+}
+
+.category-img {
+    cursor: pointer;
+}
+
+section {
+    width: 100%;
+    margin: 0 auto;
+
+}
+
+.warna {
+    background-color: #ffffff !important;
+}
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 1px;
+}
+
+.vocher {
+    width: 88%;
+    margin: 0 auto;
+  
+}
+
+
+
+
+.category-img {
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 1px solid #ddd;
+}
+
+.icon {
+  color: #000;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  padding: 5px 10px;
+
+ 
+}
+
+  .ican {
+  padding:0 60px; 
+  color: #000;
+  text-decoration: none;
+}
+
+.dropdown-menu {
+  white-space: normal !important;
+  max-width: 280px;
+  z-index: 3000 !important;
+}
+
+.dropdown-item {
+  white-space: normal !important;
+}

@@ -1,0 +1,139 @@
+/* =========================
+   GLOBAL
+========================= */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #ece3d2;
+}
+
+.logo {
+  height: 45px;
+}
+
+/* =========================
+   HEADER
+========================= */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: #ece3d2;
+}
+
+header h2 {
+  margin: 0;
+  font-size: 28px;
+}
+
+header .left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+header a {
+  color: #c0392b;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+header a:hover {
+  text-decoration: underline;
+}
+
+
+/* =========================
+   SEARCH BAR
+========================= */
+.wishlist-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  padding: 12px 20px;
+  border-radius: 30px;
+  width: 80%;
+  margin: 0 auto 40px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.wishlist-search input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 15px;
+}
+
+.wishlist-search i {
+  font-size: 18px;
+}
+
+
+/* =========================
+   PRODUCT GRID
+========================= */
+
+
+
+
+.card {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.card-body {
+  padding-bottom: 10px;
+}
+
+.card-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 15px;
+  margin-top: 10px;
+}
+
+/* ikon cinta & keranjang */
+.card-actions i {
+  font-size: 22px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.card-actions i:hover {
+  opacity: 0.7;
+}
+
+.ikon-love {
+  color: #d9534f;
+}
+
+.icon {
+  color: #000;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  padding: 5px 10px;
+
+ 
+}
+
+  .ican {
+  padding:0 60px; 
+  color: #000;
+  text-decoration: none;
+}
+
+
+.dropdown-menu {
+  white-space: normal !important;
+  max-width: 280px;
+  z-index: 3000 !important;
+}
+
+.dropdown-item {
+  white-space: normal !important;
+}

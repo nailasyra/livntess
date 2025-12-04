@@ -1,0 +1,130 @@
+
+      body {
+        padding-bottom: 80px;
+        background-color: #f2ede0;
+      }
+
+      .content-wrapper {
+        max-width: 90%;
+        margin: 2rem auto;
+      }
+
+      .product-image {
+        width: 100%;
+        height: auto;      
+        object-fit: cover;   
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        transition: opacity 0.3s ease;
+      }
+
+
+      .product-info-card {
+        background: white;
+        padding: 2rem;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        height: 100%;
+      }
+
+      .stars {
+        color: #ffc107;
+        font-size: 1.2rem;
+      }
+
+      .price-section {
+        margin: 1.5rem 0;
+      }
+
+      .current-price {
+        color: #dc3545;
+        font-size: 2rem;
+        font-weight: bold;
+      }
+
+      .old-price {
+        color: #6c757d;
+        font-size: 1.2rem;
+        text-decoration: line-through;
+      }
+
+      .discount-badge {
+        background-color: #dc3545;
+        color: #f9f7f7;
+        padding: 0.25rem 0.5rem;
+        border-radius: 4px;
+        font-size: 0.9rem;
+        font-weight: bold;
+        margin-left: 0.5rem;
+      }
+
+      .deskripsi {
+         text-align: justify;
+         text-justify: inter-word;
+      }
+
+
+/*ULASAN*/
+      .review-card {
+        background-color: #f9f7f7;
+        border: 1px solid #743014;
+        border-radius: 8px;
+        margin-bottom: 1rem;
+        padding: 1rem;
+        transition: box-shadow 0.3s;
+      }
+
+      .review-card:hover {
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      }
+
+/* FOOTER */
+      .sticky-footer {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: #f9f7f7;
+        box-shadow: 0 -2px 8px rgba(0,0,0,0.1);
+        padding: 1rem 0;
+        z-index: 1000;
+      }
+
+      .footer-content {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+        max-width: 100%;
+        padding: 0 2rem;
+      }
+
+  .footer-icon {
+  color: #000;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  padding: 5px 10px;
+  background: #ffffff;
+  border: 1px solid #743014;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+
+}
+
+
+.footer-ican{
+ color: #ffffff;
+  text-decoration: none;
+  transition: transform 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  padding: 5px 50px;
+  background: #743014;
+  border-radius: 10px;
+  font-size: 20px;
+}
+      

@@ -1,0 +1,111 @@
+body {
+   background-color: #f2ede0;
+      font-family: 'Segoe UI', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    /* Gaya untuk gambar kategori dan produk */
+    .category-card img,
+    .product-card img {
+      height: 255px;
+      object-fit: cover;
+      border-radius: 8px;
+      border-bottom: 1px;
+      width: 100%;
+    }
+
+    /* Bootstrap Card untuk Header Banner */
+    .header-banner-card {
+      height: 60vh;
+      border: none;
+      border-radius: 0;
+      overflow: hidden;
+    }
+
+    .header-banner-card .card-img {
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .header-banner-card .card-img-overlay {
+      background: rgba(0, 0, 0, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .judul-banner {
+      color: white;
+      font-size: 4rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-align: center;
+      margin: 0;
+    }
+    .card-img-top {
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 1px;
+}
+
+
+    .card-body a {
+  text-decoration: none;  
+  color: inherit;         
+}
+
+.product-card {
+  position: relative;
+  overflow: hidden;
+  transition: 0.35s ease;
+  border-radius: 15px;
+}
+
+/* HOVER EFFECT */
+.product-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* BORDER EFFECT */
+.product-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 2px solid transparent;
+  transition: 0.3s ease;
+
+  /* INI YANG PENTING BIAR LINK BISA DIKLIK */
+  pointer-events: none;
+}
+
+
+
+.icon {
+  color: #000;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  padding: 5px 10px;
+
+ 
+}
+
+  .ican {
+  padding:0 60px; 
+  color: #000;
+  text-decoration: none;
+}
+
+
+.dropdown-menu {
+  white-space: normal !important;
+  max-width: 280px;
+  z-index: 3000 !important;
+}
+
+.dropdown-item {
+  white-space: normal !important;
+}

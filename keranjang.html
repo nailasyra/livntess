@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ms">
+  <head>
+    <meta charset="UTF-8" >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <title>Keranjang</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    >
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    >
+    <link rel="stylesheet" href="keranjang.css" >
+    <script src="keranjang.js" defer></script>
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar bg-body-tertiary px-3">
+      <div class="container-fluid">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <img src="LIVN.png" alt="LOGO" width="70" >
+        </a>
+
+        <form class="d-flex flex-grow-1 my-2 my-lg-0 mx-lg-3" role="search">
+          <input
+            class="form-control me-2"
+            type="search"
+            placeholder="Search"
+            aria-label="Search"
+          >
+        </form>
+
+        <div class="d-flex align-items-center gap-3">
+          <button
+            class="btn btn-outline-success d-flex align-items-center justify-content-center"
+            type="submit"
+          >
+            <i class="bi bi-search nav-icon"></i>
+          </button>
+
+          <a href="Favorite.html" class="icon">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              fill="red"
+              class="bi bi-heart-fill"
+              viewBox="0 0 16 16"
+            >
+              <path
+                fill-rule="evenodd"
+                d="M8 1.314C12.438-3.248 23.534 4.735 8 15-7.534 4.736 3.562-3.248 8 1.314"
+              />
+            </svg>
+          </a>
+        </div>
+        <div class="d-flex align-items-center gap-3">
+          <a href="keranjang.html" class="icon">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              fill="currentColor"
+              class="bi bi-basket-fill"
+              viewBox="0 0 16 16"
+            >
+              <path
+                d="M5.071 1.243a.5.5 0 0 1 .858.514L3.383 6h9.234L10.07 1.757a.5.5 0 1 1 .858-.514L13.783 6H15.5a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-.5.5H15v5a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V9H.5a.5.5 0 0 1-.5-.5v-2A.5.5 0 0 1 .5 6h1.717zM3.5 10.5a.5.5 0 1 0-1 0v3a.5.5 0 0 0 1 0zm2.5 0a.5.5 0 1 0-1 0v3a.5.5 0 0 0 1 0zm2.5 0a.5.5 0 1 0-1 0v3a.5.5 0 0 0 1 0zm2.5 0a.5.5 0 1 0-1 0v3a.5.5 0 0 0 1 0zm2.5 0a.5.5 0 1 0-1 0v3a.5.5 0 0 0 1 0z"
+              />
+            </svg>
+          </a>
+          <div class="dropdown">
+            <a
+              class="dropdown-toggle icon"
+              href="#"
+              role="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              <i class="bi bi-bell" style="font-size: 1.6rem"></i>
+            </a>
+
+            <ul class="dropdown-menu">
+              <li>
+                <a class="dropdown-item" href="#"
+                  >Promo Spesial! Diskon hingga 35% untuk produk Home Living.</a
+                >
+              </li>
+              <li>
+                <a class="dropdown-item" href="#"
+                  >New Arrival! Rak Besi 4 Susun kini tersedia.</a
+                >
+              </li>
+              <li>
+                <a class="dropdown-item" href="#"
+                  >Voucher Baru! Dapatkan potongan Rp25.000.</a
+                >
+              </li>
+            </ul>
+          </div>
+          <a href="aboutus.html" class="icon"> <span>About Us</span></a>
+          <button class="btn btn-danger">Login</button>
+          <button class="btn btn-danger">Sign In</button>
+        </div>
+      </div>
+    </nav>
+
+    <nav
+      class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm"
+    >
+      <div class="container-fluid">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navTabs"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navTabs">
+          <ul class="navbar-nav w-100 flex-lg-row justify-content-lg-between">
+            <li class="nav-item">
+              <a href="Navbar.html" class="nav-link ican">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link ican">Cleaning Equipment</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link ican">Kitchen</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link ican">Bathroom & Laundry</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link ican">Hobbies and Lifestyle</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link ican">Home Improvement</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- JUDUL -->
+    <div class="container mt-4">
+      <h4>Keranjang Belanja</h4>
+    </div>
+
+    <!-- KONTEN KERANJANG -->
+    <div class="container my-3">
+      <div class="row g-4">
+        <!-- LEFT -->
+        <div class="col-md-7">
+          <!-- HEADER KIRI -->
+          <div class="row bg-light border p-2">
+            <div class="d-flex justify-content-between mb-3">
+              <div>
+                <input type="checkbox" id="btnPilihSemua" > Pilih Semua
+              </div>
+              <a class="btn text-danger" id="btnHapusDipilih">Hapus Produk</a>
+            </div>
+          </div>
+
+          <!-- TOKO TERDEKAT -->
+          <div class="row bg-light border mt-1 p-3">
+            <div class="d-flex justify-content-between mb-3">
+              <div><input type="checkbox" > Diproses di Toko Terdekat</div>
+            </div>
+          </div>
+
+          <!-- ITEM LIST -->
+          <div id="itemList">
+            <!-- ITEM -->
+            <div
+              class="row bg-light border justify-content-between mb-3 p-2 cart-item"
+            >
+              <div class="col">
+                <div
+                  class="d-flex align-items-center pt-3 pb-1 qty-box"
+                  data-price="499000"
+                  data-promo="100000"
+                >
+                  <input type="checkbox" class="item-check" >
+
+                  <img src="rakbesi.jpg" alt="rakbesi" class="rak" >
+
+                  <div class="flex-grow-1">
+                    <p class="mb-1 fw-semibold">
+                      LIVN 4 RAK BESI DAN BAK TROL 4 TINGKAT - PUTIH
+                    </p>
+                    <p class="fw-bold mb-1">
+                      Rp 499.000 <span class="promo-badge">promo</span>
+                    </p>
+                  </div>
+
+                  <!-- DELETE -->
+                  <button class="btn btn-sm bg-light mb-2 item-delete">
+                    🗑️
+                  </button>
+
+                  <!-- QTY -->
+                  <div class="d-flex align-items-center">
+                    <button class="btn btn-light border btn-sm minus">−</button>
+                    <div
+                      class="px-3 py-1 bg-light border text-dark mx-1 rounded jumlah"
+                    >
+                      1
+                    </div>
+                    <button class="btn btn-light border btn-sm plus">+</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="col-md-5">
+          <div class="card p-3">
+            <h5 class="mb-3">Detail Rincian Pembayaran</h5>
+
+            <div class="d-flex justify-content-between mb-2">
+              <span>Subtotal Harga Produk</span>
+              <span id="subtotal">Rp 0</span>
+            </div>
+
+            <div class="d-flex justify-content-between text-danger mb-2">
+              <span>Promo Produk</span>
+              <span id="promo">- Rp 0</span>
+            </div>
+
+            <hr >
+
+            <div class="d-flex justify-content-between fs-5 mb-3">
+              <span>Total Pembayaran</span>
+              <span id="total">Rp 0</span>
+            </div>
+
+            <button class="btn btn-bayar w-100 py-2 fw-semibold">
+              Lanjut Bayar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BOOTSTRAP JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

@@ -1,0 +1,50 @@
+body {
+    background-color: #f2ede0;
+}
+
+.card.no {
+    width: 100%;
+    max-width: 250px;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 1px solid #ddd;
+}
+
+.no {
+    width: 18rem
+}
+
+.icon {
+  color: #000;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  padding: 5px 10px;
+
+ 
+}
+
+  .ican {
+  padding:0 60px; 
+  color: #000;
+  text-decoration: none;
+}
+
+
+.dropdown-menu {
+  white-space: normal !important;
+  max-width: 280px;
+  z-index: 3000 !important;
+}
+
+.dropdown-item {
+  white-space: normal !important;
+}

@@ -1,0 +1,59 @@
+body {
+    background: #f2ede0;
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 24px;
+}
+
+.promo-badge {
+    font-size: 10px;
+    background: #d9534f;
+    padding: 2px 5px;
+    border-radius: 5px;
+}
+
+.item-img {
+    width: 85px;
+    height: 85px;
+}
+
+.btn-bayar {
+    background-color: #d12323;
+    color: #000;
+}
+
+.rak {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.icon {
+  color: #000;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  padding: 5px 10px;
+}
+
+
+  .nav-link{
+  padding:0 60px; 
+  color: #000;
+  text-decoration: none;
+}
+
+
+.dropdown-menu {
+  white-space: normal !important;
+  max-width: 280px;
+  z-index: 3000 !important;
+}
+
+.dropdown-item {
+  white-space: normal !important;
+}
